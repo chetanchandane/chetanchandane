@@ -1,120 +1,73 @@
 ![Hello](assets/hello.gif)
+# Chetan Chandane
 
-### AI Engineer + Software Engineer · MS CS @ RIT '26
+**Software Engineer** building the distributed, cloud-native backends behind AI applications.
+MS Computer Science, Rochester Institute of Technology (2026) · AWS Certified Solutions Architect · Rochester, NY, open to relocation.
 
-> Previously shipped C#/Azure features at Excellus BCBS · Building LangGraph agents for healthcare · Open to full-time AI Engineer/SWE roles · Open to relocation.
-
----
-
-## About Me
-
-I build production software where reliability actually matters — healthcare, telecom, regulated systems. Three years in, I've learned the unglamorous truth: the engineers teams trust aren't the ones who write the cleverest code, they're the ones who ask the right questions before writing any.
-
-That's the lane I work in. Java, C#, Python microservices. Cloud-native systems that hold up under real load. AI/ML where it removes friction instead of adding ceremony.
-
-- 🏥 **Ex-SWE Intern @ Excellus BCBS** — Shipping C# across 5 Azure Functions + ASP.NET Core APIs powering 1,000+ daily Rx operations. Cut Azure DevOps pipeline time **35% (12 → 8 min)** and broken builds **~30%** via pre-commit Jest hooks.
-- 🌐 **Former SWE @ Vodafone (_VOIS)** — Owned CI/CD across 7 microservices, built event-driven ServiceNow automation processing **~5,000 tickets/month** (saved support ~7 hrs/week), and reduced MTTR using ELK observability dashboards.
-- 🤖 **Built [TriageAI](https://github.com/chetanchandane/TriageAI)** — Autonomous LangGraph + MCP agent for clinical inbox triage. Reduced false-positive emergency alerts **84%** while holding **100% safety recall** across 1.6M+ tokens of stress testing. Designed for 2026 FDA CDS compliance.
-- ☁️ **AWS Certified Solutions Architect Associate** + **Cloud Practitioner** · Terraform, Docker, GitHub Actions, Azure DevOps
-- 🎶 Best debugging happens with Hans Zimmer on loop. Worst debugging happens at 2am — but Claude and Copilot make it bearable.
-- 🌐 **Portfolio:** [chetanchandane.vercel.app](https://chetanchandane.vercel.app) · 📬 **cc5831@rit.edu**
+[Portfolio](https://chetanchandane.vercel.app) · [LinkedIn](https://www.linkedin.com/in/chetanchandane/) · chetan.chandane2026@gmail.com
 
 ---
 
-### 🛠 Tech Stack
+## About
 
-**Languages**
+Three years shipping production software in regulated environments: healthcare and telecom, where an outage is a real problem for real people. I work on the infrastructure layer, the part that has to keep working when traffic spikes, a consumer dies mid-batch, or a model returns something unexpected.
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+Currently focused on event-driven systems (Kafka, Kubernetes) and the retrieval and evaluation pipelines that make LLM features reliable enough to deploy.
 
-**Frameworks & Libraries**
-
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-
-**AI / ML**
-
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)
-![Cosmos DB](https://img.shields.io/badge/Azure%20CosmosDB-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-
-**Certifications**
-
-<p>
-<a href="https://drive.google.com/file/d/1xl_UNUJ-wTvmQ-J3rmEuPzQF1HT-CBuW/view?usp=sharing"><img src="assets/aws-certified-solutions-architect-associate.png" alt="AWS Solutions Architect Associate" width="120"/></a>
-<a href="https://drive.google.com/file/d/1lO6xmCxKIkDJHEye9eSe-32KusTOy5aP/view?usp=sharing"><img src="assets/aws-certified-cloud-practitioner.png" alt="AWS Cloud Practitioner" width="120"/></a>
-</p>
+**Experience**
+- **Software Engineer, Co-op at Excellus BCBS** (Sep 2025 to May 2026). Shipped C#/.NET and Angular features across 5 Azure Functions and ASP.NET Core APIs on a HIPAA-regulated platform. Cut CI/CD runtime 35% and broken builds 30%.
+- **Software Engineer at Vodafone Intelligent Solutions** (Oct 2020 to Jul 2023). Built and maintained Java Spring Boot APIs across a 7-service microservices platform. Shipped an event-driven classification pipeline auto-triaging 5,000 tickets/month.
 
 ---
 
-### 🚧 Featured Projects
+## Featured Projects
 
-**🏥 [TriageAI — Autonomous Clinical Inbox Triage](https://github.com/chetanchandane/TriageAI)**
-Autonomous agentic state machine built with LangGraph + Model Context Protocol (MCP) for safely automating clinical inbox triage. Reduced false-positive emergency alerts **84%** while maintaining **100% safety recall** across 1.6M+ tokens of stress testing. Designed for 2026 FDA CDS compliance with human-in-the-loop investigative copilot patterns.
-`LangGraph` `MCP` `Python` `LLMs` `Healthcare AI`
+### [DocStream](https://github.com/chetanchandane/doc-stream) · Event-driven document processing pipeline
+Documents enter through a FastAPI gateway, stream over Kafka to async workers that run embedding and enrichment, and land in PostgreSQL and Qdrant. Built for the failure cases: a transactional outbox for atomic publishes, Redis-backed idempotent consumers, and a dead-letter queue for poison messages. Runs on Kubernetes with autoscaling driven by consumer lag, traced end to end with OpenTelemetry.
 
-**🍽 [NutriAI — Serverless Nutrition Platform on AWS](https://github.com/chetanchandane/cloud-native-aws-application)**
-End-to-end serverless system that extracts macronutrients from food labels and generates LLM-powered diet plans. 6 Terraform modules (compute, networking, storage, IAM, monitoring) with full dev/prod parity. Load-tested to **1,000+ concurrent requests at 99.9% uptime** with sub-second warm Lambda latency.
-`AWS Lambda` `Terraform` `GitHub Actions` `Python`
+`Python` `FastAPI` `Kafka` `Kubernetes` `PostgreSQL` `Qdrant` `Redis` `OpenTelemetry`
 
-**📝 [GitHub2Blog — Agentic Repo-to-Blog Pipeline](https://github.com/chetanchandane/agentic-github2blog)**
-Agentic AI system that analyzes a GitHub repo's structure and commit history, then auto-generates a technical blog post in Markdown — with optional Dev.to publishing. Built as a one-shot tool to turn shipped work into shareable writing.
-`LangChain` `Python` `Dev.to API`
+### [ClinRAG](https://github.com/chetanchandane/rag) · Production RAG service ([live demo](https://rag-eejt.onrender.com/))
+Question answering over FDA regulatory documents with inline source citations. Hybrid retrieval (BM25 plus dense, RRF fusion) with a cross-encoder reranker, reaching 0.88 answer faithfulness on a 430-question evaluation set. A CI gate blocks any deploy that drops below threshold, so retrieval regressions never reach production silently.
 
-**🔔 [Watcher — Zero-Cost Job Alert Automation](https://github.com/chetanchandane/watcher)**
-Persistent Microsoft careers job alert running entirely on free tier. Scrapes role listings, deduplicates, and pushes notifications without a single dollar of infrastructure cost.
-`Python` `GitHub Actions` `Web Scraping`
+`Python` `FastAPI` `Qdrant` `Ragas` `LangSmith` `GitHub Actions`
 
----
+### [TriageAI](https://github.com/chetanchandane/TriageAI) · Agentic clinical triage ([live demo](https://huggingface.co/spaces/chetan-AIE/triage-ai-agent))
+A cyclic LangGraph agent using MCP tool-calling for record retrieval, policy search, and scheduling. A two-stage guardrail (deterministic rules plus LLM verification) held 100% emergency recall while cutting false positives 84% across 189 adversarial cases, correctly escalating keyword-free presentations like silent strokes and CO poisoning. Tool-call error rate of 0% across a 640-run evaluation suite.
 
-### 🌱 Currently Exploring
+`Python` `LangGraph` `MCP` `ChromaDB` `PostgreSQL`
 
-- **Eval pipelines for AI agents** — moving beyond vibes-based testing for LangGraph systems
-- **Azure Durable Functions + Event Grid** — orchestrating long-running workflows in serverless
-- **Production-grade RAG** — chunking strategies, retrieval evaluation, hybrid search
-- **MCP server design patterns** — the protocol post-Claude 4
+### [NutriAI](https://github.com/chetanchandane/cloud-native-aws-application) · Serverless nutrition platform on AWS
+Extracts macronutrients from food label photos and generates diet plans. React frontend, 8 REST endpoints on API Gateway, Lambda backend, DynamoDB storage, Cognito auth. Fully provisioned as code with 6 reusable Terraform modules across dev and prod, deployed through GitHub Actions.
+
+`React` `AWS Lambda` `API Gateway` `DynamoDB` `Terraform` `GitHub Actions`
 
 ---
 
-### 🎯 What I'm Looking For
+## Tech
 
-Full-time **AI Engineer** | **Software Engineer (Full-Stack)** roles, US-based, available **May 2026**.
+**Languages** Java · Python · C# · TypeScript · SQL
+**Backend** Spring Boot · FastAPI · ASP.NET Core · REST APIs · Microservices · Kafka
+**Cloud and Infra** AWS (Lambda, API Gateway, DynamoDB, S3, Cognito) · Azure · Kubernetes · Docker · Terraform
+**Data** PostgreSQL · MongoDB · Redis · Qdrant
+**Practices** CI/CD (GitHub Actions, Azure DevOps) · pytest · Jest · integration testing · OpenTelemetry · Agile
+**AI** RAG pipelines · LangGraph · LangChain · MCP · LangSmith · OpenAI and Anthropic APIs
 
-Especially excited about teams shipping AI into regulated industries — proptech, healthcare, finance, govtech — where reliability and safety actually matter. If that's you, let's talk.
+**Certifications** AWS Certified Solutions Architect, Associate · AWS Certified Cloud Practitioner
 
 ---
 
-### 🤝 Connect
+## Currently Working On
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://chetanchandane.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetanchandane/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cc5831@g.rit.edu)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/chetanecho)
+- Evaluation pipelines for agentic systems, moving past vibes-based testing
+- Chunking and retrieval strategies for production RAG
+- MCP server design patterns
 
-<p align="center"><sub>Last updated: May 2026 · Open to opportunities · DMs welcome</sub></p>
+---
+
+## Open To
+
+Full-time **Software Engineer** and **AI Engineer** roles, US-based, available immediately.
+Most interested in teams shipping AI into regulated domains where reliability is a requirement rather than a nice-to-have.
+
+Best reached at chetan.chandane2026@gmail.com.
