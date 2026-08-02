@@ -6,7 +6,7 @@
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chetan.chandane2026@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetanchandane/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-chetanchandane.vercel.app-blueviolet?style=for-the-badge&logo=vercel)](https://chetanchandane.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-chetanchandane.com-blueviolet?style=for-the-badge&logo=vercel)](https://chetanchandane.vercel.app)
 
 </div>
 
