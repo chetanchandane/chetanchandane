@@ -1,121 +1,160 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Chetan%20Chandane&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Chetan Chandane — AI Engineer · Eval-Gated Agents & Production RAG" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=FE428E&center=true&vCenter=true&repeat=true&width=800&height=60&lines=Backend+Software+Engineer;Distributed+Systems+%7C+APIs+%7C+Cloud+Infrastructure;Applied+AI%3A+RAG%2C+Agents%2C+LLM+Evaluation)](https://git.io/typing-svg)
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chetan.chandane2026@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetanchandane/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-chetanchandane.com-blueviolet?style=for-the-badge&logo=vercel)](https://chetanchandane.vercel.app)
+[![Watch Intro Video](https://img.shields.io/badge/▶_Watch_Intro_Video-0f172a?style=for-the-badge&logo=loom&logoColor=10b981)](https://www.loom.com/share/07eb19751a1d4db990cb6afdfbf014a0)
+[![Portfolio + Ask My AI](https://img.shields.io/badge/Portfolio_%2B_Ask_My_AI-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8)](https://chetanchandane.com)
+[![Email](https://img.shields.io/badge/chetanchandane.ai%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=f59e0b)](mailto:chetanchandane.ai@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=818cf8)](https://www.linkedin.com/in/chetanchandane/)
 
 </div>
 
----
+<br />
 
-### About Me
-
-Backend software engineer. I build **distributed services, APIs, and data pipelines**, and increasingly the **applied AI systems** that run on top of them.
-
-**MS Computer Science, Rochester Institute of Technology.** Three years shipping production backends before that: **Excellus BlueCross BlueShield** (C#, ASP.NET Core, Azure, cut CI/CD deploy time 35%) and **Vodafone Intelligent Solutions** (Java, Spring Boot microservices, auto-triaged ~5,000 ITSM tickets a month).
-
-- **Backend first.** Event-driven architecture on Kafka, CQRS, Postgres schema and migrations, REST API design, Docker and Kubernetes
-- **Applied AI second, and grounded in the same discipline.** RAG retrieval pipelines, agent orchestration, and LLM evaluation treated as engineering problems with tests, traces, and CI gates rather than prompt tinkering
-- **Open to new grad and early-career SWE roles**, backend or applied AI. F-1 OPT, seeking H-1B sponsorship
-- Writing about what I build, weekly, on [LinkedIn](https://www.linkedin.com/in/chetanchandane/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/kpi-strip-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/kpi-strip-light.svg" />
+  <img alt="Production AI Engineering Metrics: 0/1,140 cross-tenant leaks, 80% to 94% agent pass rate, 10/10 attacks contained, 261 ms RAG retrieve p95" src="./assets/kpi-strip-dark.svg" width="100%" />
+</picture>
 
 ---
 
-### Experience
+### Why Founders Hire Me as an AI Engineer
 
-| | |
+Most AI demos look great on 5 hand-picked prompts and break the moment real users, tenants, or bad edits hit them. I build **LLM systems from cloud infrastructure to agent logic** — with deterministic CI gates, adversarial evals, and 3+ years of production backend engineering underneath.
+
+```diff
+- "Prompt looks good on 5 manual runs — ship it."
++ CI eval gates: Agent-Gate (dev gain + 100% safeguard + hidden holdout) & Serval Eval (blocks 96.67% cite regression)
+
+- "Filter tenant_id in app code and hope nobody leaks data."
++ PostgreSQL Row-Level Security enforced in the DB + CI leak matrix (0 leaks across 1,140 tenant/role requests)
+
+- "Trust the LLM's citations and answers."
++ Verbatim source-quote verification (98%–100% citation validity) + 30/30 unanswerable refusals + 10/10 attacks contained
+
+- "Fragile notebook wrapper with no observability or load tests."
++ FastAPI + AWS Lambda/SQS/DLQ + OpenTelemetry + Terraform + k6 load tests (261 ms p95, 0 errors over 3,700 requests)
+```
+
+---
+
+### Flagship AI Systems
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-flow-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/systems-flow-light.svg" />
+  <img alt="How I Engineer Production AI Systems: Multi-Tenant Data Plane, Eval-Gated Policy Loop, Adversarial Eval Harness" src="./assets/systems-flow-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+#### 1. [`agent-gate`](https://github.com/chetanchandane/agent-gate) — Regression Gate for AI Agent Changes
+> **[GitHub](https://github.com/chetanchandane/agent-gate)** · **[Live Report](https://chetanchandane.github.io/agent-gate/)** · **[Video Walkthrough](https://youtu.be/VXt3k7bdNls)** · `Solo · 2026`
+
+- **Result:** **94% agent pass rate** (up from 80%, `141/150`) after the gate accepted 1 of 7 candidate policy changes; safeguard pass rate held at **100%** and **3/3 deliberately flawed policies** were rejected.
+- **How it works:** Built a deterministic CI gate in GitHub Actions — a policy change ships only if it improves a development set, causes **zero regression** on a protected safeguard set, and holds on a hidden holdout set.
+- **Stack:** `Python` `LangGraph` `Anthropic Claude API` `Pydantic` `OpenTelemetry` `GitHub Actions`
+
+#### 2. [`serval-agent-eval`](https://github.com/chetanchandane/serval-agent-eval) — CI-Gated Eval Harness for a Help-Desk Agent
+> **[GitHub](https://github.com/chetanchandane/serval-agent-eval)** · **[Live Scorecard](https://chetanchandane.github.io/serval-agent-eval/)** · **[Architecture](https://chetanchandane.github.io/serval-agent-eval/architecture.html)** · **[Deck](https://chetanchandane.github.io/serval-agent-eval/deck.html)** · **[Video Walkthrough](https://youtu.be/3tMilsLDzTM)** · `Solo · 2026`
+
+- **Result:** Measured **100% citation validity**, **100% escalation correctness**, and **10/10 adversarial attacks contained**; the CI gate blocked a regression that dropped citation validity to **96.67%** and auto-drafted the fix.
+- **How it works:** Evaluates an ITSM help-desk agent's REST API across **79 requests in 5 classes** (`answerable`, `unanswerable`, `action`, `escalation`, `adversarial`), scored by deterministic checks plus a budget-capped LLM judge.
+- **Stack:** `Python` `LLM-as-Judge` `Gemini` `REST` `GitHub Actions` `uv` `pytest`
+
+#### 3. [`rag-data-plane`](https://github.com/chetanchandane/rag-data-plane) — Multi-Tenant RAG Platform on AWS
+> **[GitHub](https://github.com/chetanchandane/rag-data-plane)** · **[Demo Video](https://youtu.be/blWMjSM_nFI)** · `Solo · 2026`
+
+- **Result:** **0 leaks** across a CI leak test of **1,140 requests** (6 tenant/role combinations via PostgreSQL Row-Level Security); **98% citation validity** (`147/150`) with **30/30 unanswerable refusals**; k6 load test at **261 ms p95** with **0 errors over 3,700 requests**.
+- **How it works:** Fault-tolerant ingestion (`S3`, `EventBridge`, `SQS`, dead-letter queue) where a worker killed mid-run resumed with **0 duplicate chunks**; hybrid `pgvector` + full-text retrieval and verbatim source-quote verification.
+- **Stack:** `Python` `FastAPI` `AWS Lambda` `SQS` `EventBridge` `PostgreSQL + pgvector (RLS)` `Amazon Bedrock` `Terraform`
+
+<details>
+<summary><b>More Shipped AI Systems</b> — TriageAI · Clinical Trial Compliance RAG · Ask Chetan Digital Twin</summary>
+
+<br />
+
+| System | What It Ships | Measured Signal | Links |
+| --- | --- | --- | --- |
+| **TriageAI** | Multi-agent clinical triage state machine (LangGraph + MCP + ChromaDB RAG + HITL `interrupt()`) | **100% safety recall** (159 msgs), **84% fewer false positives**, 640 load-tested runs (`10.18s` P50) | [GitHub](https://github.com/chetanchandane/TriageAI) |
+| **Clinical Trial Compliance RAG** | FastAPI RAG over FDA/ICH docs (HyDE + hybrid BM25/dense + RRF + Cohere Rerank + Ragas CI gate) | **+37% Context Precision** (`0.59 → 0.80`), **+24% Context Recall** (`0.72 → 0.89`) on 294 questions | [GitHub](https://github.com/chetanchandane/rag) |
+| **Ask Chetan (Digital Twin)** | Context-grounded Claude Haiku portfolio chatbot over curated KB (Vercel serverless + React/TS) | Zero-hallucination strict fallback answering visitor & recruiter questions in real time | [Live](https://chetanchandane.com) |
+
+</details>
+
+---
+
+### Production Engineering Experience · `3+ Years Shipping Real Systems`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Excellus BlueCross BlueShield</h4>
+      <sub><b>Software Engineer Intern</b> · Sep 2025 – May 2026 · Rochester, NY</sub>
+      <ul>
+        <li>On a 4-dev, 5-QA team, shipped <b>8+ production features</b> end-to-end on Candesa, a HIPAA-regulated pharmacy platform (Angular, ASP.NET Core REST APIs, Azure), including the AG Grid intervention queue.</li>
+        <li>Owned <b>15+ production C# Azure Functions</b> with retry logic separating temporary from permanent failures; resolved production incidents across UI, API, function, data, and search layers.</li>
+        <li>Built nested <b>Azure Cognitive Search</b> schemas with faceted filtering across <b>10+ healthcare data domains</b>.</li>
+        <li>Cut Azure DevOps pipeline runtime by <b>35%</b> (12 to 8 min) and remediated <b>15+ NuGet vulnerabilities</b>.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Vodafone Intelligent Solutions</h4>
+      <sub><b>Software Engineer</b> · Oct 2020 – Jun 2023 · Pune, India</sub>
+      <ul>
+        <li>On a 9-dev, 7-QA team, built <b>Java Spring Boot REST APIs</b> for an order platform migrating off a legacy monolith; hardened <b>Kafka</b> retries and dead-letter queues.</li>
+        <li>Cut a dashboard endpoint from <b>105 SQL queries to 1</b> (JPQL <code>JOIN FETCH</code>, composite index, Redis), improving API response time <b>25% across 10+ endpoints</b>.</li>
+        <li>Owned CI/CD for <b>15+ microservices</b> (Jenkins, Maven) and fixed a thread-pool exhaustion outage with circuit breakers.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+> **Education & Certification:** **MS in Computer Science**, Rochester Institute of Technology (`Aug 2023 – May 2026`) · **B.Tech in Information Technology**, University of Mumbai (`Aug 2016 – May 2020`) · **AWS Certified Solutions Architect – Associate**
+
+---
+
+### Technical Stack
+
+| Layer | Technologies |
 | --- | --- |
-| **Software Engineer**, Excellus BlueCross BlueShield | C# / ASP.NET Core / Azure Functions / Cosmos DB / Angular. Reduced CI/CD deployment time 35% and broken builds ~30% |
-| **Software Engineer**, Vodafone Intelligent Solutions | Java / Spring Boot microservices. Automated ITSM triage for ~5,000 tickets per month, saving ~7 engineer-hours weekly |
-| **Research Assistant**, RIT | Proteomics mass-spectrometry pipelines. Debugged C++ search engines (Comet, X!Tandem) on SLURM HPC |
+| **AI / LLM** | `LangGraph` `Anthropic Claude API` `Amazon Bedrock` `Gemini` `RAG` `pgvector` `LLM Evaluation & LLM-as-Judge` `Agentic Workflows` `Prompt-Injection & Adversarial Testing` `Claude Code (hooks, MCP)` |
+| **Languages** | `Python` `C#` `Java` `TypeScript` `SQL` |
+| **Backend & Data** | `FastAPI` `ASP.NET Core` `Spring Boot` `Kafka` `PostgreSQL (Row-Level Security)` `Redis` `DynamoDB` `SQL Server` |
+| **Cloud & DevOps** | `AWS (Lambda, API Gateway, S3, SQS, EventBridge, RDS)` `Azure (Functions, DevOps, Cognitive Search)` `Docker` `Terraform` `GitHub Actions` `OpenTelemetry` `uv` |
 
 ---
 
-### Featured Projects
+<details>
+<summary><b>GitHub Activity &amp; Contribution Graph</b></summary>
 
-| Project | What it demonstrates |
-| --- | --- |
-| [DocStream](https://github.com/chetanchandane/doc-stream) | **Distributed systems.** Event-driven document pipeline on Kafka. CQRS write/read split, transactional outbox, idempotent consumers, retry + DLQ, Helm on Kubernetes, Prometheus/Grafana, testcontainers integration suite, CI asserting zero pod restarts |
-| [ClinRAG](https://github.com/chetanchandane/rag) | **Production API design + applied AI.** FastAPI RAG service over FDA/ICH documents. Qdrant, HyDE, hybrid BM25 + dense retrieval with RRF, Cohere reranking, LangSmith tracing, Ragas eval gate in CI at 0.88 faithfulness |
-| [TriageAI](https://github.com/chetanchandane/TriageAI) | **Systems thinking applied to agents.** Multi-agent clinical triage on LangGraph + MCP + ChromaDB. 640-run eval suite, 100% emergency recall, 84% false-positive reduction across 189 adversarial cases, 0% tool-call errors |
-| [cloud-native-aws-application](https://github.com/chetanchandane/cloud-native-aws-application) | **Cloud infrastructure.** Serverless app on Lambda, API Gateway, DynamoDB, Cognito. Terraform + GitHub Actions, 99.9% availability |
-
----
-
-### Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Backend & Distributed Systems**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-**Cloud, Infra & Observability**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-**Applied AI**
-
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-
-**Certifications**
-
-![AWS SAA](https://img.shields.io/badge/AWS_Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![AWS CCP](https://img.shields.io/badge/AWS_Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-
----
-
-### GitHub Stats
+<br />
 
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=chetanchandane&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=radical&locale=en&hide_border=true)
-![languages](https://github-readme-stats.vercel.app/api/top-langs?username=chetanchandane&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=radical&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=chetanchandane&theme=tokyonight&hide_border=true)
 
-![streak](https://streak-stats.demolab.com?user=chetanchandane&theme=radical&hide_border=true)
-
-![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=chetanchandane&theme=redical&hide_border=true&area=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=chetanchandane&theme=github-compact&hide_border=true&area=true)
 
 </div>
 
----
+</details>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="Open to AI Engineer roles — San Francisco, CA (Relocating) — Available Jan 2027" src="./assets/footer-dark.svg" width="100%" />
+</picture>
 
 <div align="center">
 
-**Open to new grad and early-career backend / applied AI engineering roles.**
-[Email](mailto:chetan.chandane2026@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chetanchandane/) · [Portfolio](https://chetanchandane.vercel.app)
-
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=chetanchandane.chetanchandane&left_color=grey&right_color=fe428e)
+[Email](mailto:chetanchandane.ai@gmail.com) · [Intro Video](https://www.loom.com/share/07eb19751a1d4db990cb6afdfbf014a0) · [Portfolio](https://chetanchandane.com) · [LinkedIn](https://www.linkedin.com/in/chetanchandane/)
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />

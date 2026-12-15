@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-label="How Chetan Engineers Production AI Systems">
+  <defs>
+    <style>
+      @keyframes flowDash {
+        from { stroke-dashoffset: 20; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-line { animation: flowDash 1.4s linear infinite; }
+    </style>
+  </defs>
+  <rect width="1200" height="236" fill="#0d1117"/>
+
+  <text x="2" y="24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#9aa7b8">HOW I ENGINEER PRODUCTION AI SYSTEMS</text>
+  <text x="1198" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#6e7b8b">INFRA → AGENTS → EVALS</text>
+
+  
+  <g>
+    <rect x="0" y="48" width="356" height="176" rx="12" fill="#131922" stroke="#26303d" stroke-width="1"/>
+    <rect x="18" y="64" width="32" height="22" rx="6" fill="#0c2233" stroke="#164263" stroke-width="1"/>
+    <text x="34" y="79" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">01</text>
+    <text x="60" y="79" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.4" fill="#38bdf8">MULTI-TENANT DATA PLANE</text>
+    <text x="18" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#f0f6fc">rag-data-plane</text>
+    <rect x="18.0" y="122" width="44" height="28" rx="6" fill="#161b22" stroke="#26303d" stroke-width="1"/><text x="40.0" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#f0f6fc">JWT</text><text x="70.7" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#38bdf8">→</text><rect x="79.3" y="122" width="44" height="28" rx="6" fill="#161b22" stroke="#26303d" stroke-width="1"/><text x="101.3" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#f0f6fc">RLS</text><text x="132.0" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#38bdf8">→</text><rect x="140.7" y="122" width="92" height="28" rx="6" fill="#161b22" stroke="#26303d" stroke-width="1"/><text x="186.7" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#f0f6fc">pgvector+FTS</text><text x="241.3" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#38bdf8">→</text><rect x="250.0" y="122" width="88" height="28" rx="6" fill="#161b22" stroke="#26303d" stroke-width="1"/><text x="294.0" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#f0f6fc">Quote Check</text>
+    <line x1="18" y1="168" x2="338" y2="168" stroke="#1f2937" stroke-width="1"/>
+    <circle cx="24" cy="194" r="3.5" fill="#38bdf8"/>
+    <text x="36" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#9aa7b8">0 leaks · crash-safe SQS/DLQ · 30/30 refusals</text>
+  </g>
+  <g>
+    <rect x="422" y="48" width="356" height="176" rx="12" fill="#131922" stroke="#26303d" stroke-width="1"/>
+    <rect x="440" y="64" width="32" height="22" rx="6" fill="#0b2920" stroke="#134e3a" stroke-width="1"/>
+    <text x="456" y="79" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#34d399">02</text>
+    <text x="482" y="79" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.4" fill="#34d399">EVAL-GATED POLICY LOOP</text>
+    <text x="440" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#f0f6fc">agent-gate</text>
+    <rect x="440.0" y="122" width="80" height="28" rx="6" fill="#161b22" stroke="#26303d" stroke-width="1"/><text x="480.0" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#f0f6fc">Policy Diff</text><text x="528.7" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#34d399">→</text><rect x="537.3" y="122" width="66" height="28" rx="6" fill="#161b22" stroke="#26303d" stroke-width="1"/><text x="570.3" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#f0f6fc">Dev+Safe</text><text x="612.0" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#34d399">→</text><rect x="620.7" y="122" width="62" height="28" rx="6" fill="#161b22" stroke="#26303d" stroke-width="1"/><text x="651.7" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#f0f6fc">Holdout</text><text x="691.3" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#34d399">→</text><rect x="700.0" y="122" width="60" height="28" rx="6" fill="#161b22" stroke="#26303d" stroke-width="1"/><text x="730.0" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#f0f6fc">CI Gate</text>
+    <line x1="440" y1="168" x2="760" y2="168" stroke="#1f2937" stroke-width="1"/>
+    <circle cx="446" cy="194" r="3.5" fill="#34d399"/>
+    <text x="458" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#9aa7b8">deterministic merge gate · 3/3 bad edits blocked</text>
+  </g>
+  <g>
+    <rect x="844" y="48" width="356" height="176" rx="12" fill="#131922" stroke="#26303d" stroke-width="1"/>
+    <rect x="862" y="64" width="32" height="22" rx="6" fill="#2b1e0a" stroke="#523711" stroke-width="1"/>
+    <text x="878" y="79" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#f59e0b">03</text>
+    <text x="904" y="79" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.4" fill="#f59e0b">ADVERSARIAL EVAL HARNESS</text>
+    <text x="862" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#f0f6fc">serval-agent-eval</text>
+    <rect x="862.0" y="122" width="64" height="28" rx="6" fill="#161b22" stroke="#26303d" stroke-width="1"/><text x="894.0" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#f0f6fc">79 Cases</text><text x="931.3" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#f59e0b">→</text><rect x="936.7" y="122" width="102" height="28" rx="6" fill="#161b22" stroke="#26303d" stroke-width="1"/><text x="987.7" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#f0f6fc">Checks+Judge</text><text x="1044.0" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#f59e0b">→</text><rect x="1049.3" y="122" width="58" height="28" rx="6" fill="#161b22" stroke="#26303d" stroke-width="1"/><text x="1078.3" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#f0f6fc">CI Gate</text><text x="1112.7" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#f59e0b">→</text><rect x="1118.0" y="122" width="64" height="28" rx="6" fill="#161b22" stroke="#26303d" stroke-width="1"/><text x="1150.0" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#f0f6fc">Auto-Fix</text>
+    <line x1="862" y1="168" x2="1182" y2="168" stroke="#1f2937" stroke-width="1"/>
+    <circle cx="868" cy="194" r="3.5" fill="#f59e0b"/>
+    <text x="880" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#9aa7b8">10/10 attacks held · blocks 96.67% cite drop</text>
+  </g>
+  
+  <g>
+    <line class="flow-line" x1="360" y1="136" x2="412" y2="136" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 5"/>
+    <polygon points="410,131 418,136 410,141" fill="#38bdf8"/>
+  </g>
+  <g>
+    <line class="flow-line" x1="782" y1="136" x2="834" y2="136" stroke="#34d399" stroke-width="2" stroke-dasharray="5 5"/>
+    <polygon points="832,131 840,136 832,141" fill="#34d399"/>
+  </g>
+</svg>

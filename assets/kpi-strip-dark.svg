@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-label="Production AI Engineering Metrics">
+  <rect width="1200" height="128" fill="#0d1117"/>
+  
+  <g>
+    <rect x="0" y="4" width="285" height="120" rx="12" fill="#131922" stroke="#26303d" stroke-width="1"/>
+    <rect x="18" y="4" width="64" height="3.5" rx="1.75" fill="#38bdf8"/>
+    <text x="22" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="30" font-weight="800" letter-spacing="-0.8" fill="#f0f6fc">0 / 1,140</text>
+    <text x="22" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">Cross-Tenant Leaks</text>
+    <text x="22" y="102" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#6e7b8b">Postgres RLS · CI leak matrix</text>
+  </g>
+  <g>
+    <rect x="305" y="4" width="285" height="120" rx="12" fill="#131922" stroke="#26303d" stroke-width="1"/>
+    <rect x="323" y="4" width="64" height="3.5" rx="1.75" fill="#34d399"/>
+    <text x="327" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="30" font-weight="800" letter-spacing="-0.8" fill="#f0f6fc">80% → 94%</text>
+    <text x="327" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#34d399">Agent Pass Rate</text>
+    <text x="327" y="102" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#6e7b8b">100% safeguard · hidden holdout</text>
+  </g>
+  <g>
+    <rect x="610" y="4" width="285" height="120" rx="12" fill="#131922" stroke="#26303d" stroke-width="1"/>
+    <rect x="628" y="4" width="64" height="3.5" rx="1.75" fill="#f59e0b"/>
+    <text x="632" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="30" font-weight="800" letter-spacing="-0.8" fill="#f0f6fc">10 / 10</text>
+    <text x="632" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f59e0b">Attacks Contained</text>
+    <text x="632" y="102" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#6e7b8b">100% citation &amp; escalation</text>
+  </g>
+  <g>
+    <rect x="915" y="4" width="285" height="120" rx="12" fill="#131922" stroke="#26303d" stroke-width="1"/>
+    <rect x="933" y="4" width="64" height="3.5" rx="1.75" fill="#818cf8"/>
+    <text x="937" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="30" font-weight="800" letter-spacing="-0.8" fill="#f0f6fc">261 ms</text>
+    <text x="937" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#818cf8">RAG Retrieve p95</text>
+    <text x="937" y="102" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#6e7b8b">0 errors over 3,700 k6 reqs</text>
+  </g>
+</svg>
