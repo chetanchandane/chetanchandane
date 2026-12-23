@@ -150,7 +150,7 @@ Most AI demos look great on 5 hand-picked prompts and break the moment real user
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Open to AI Engineer roles — San Francisco, CA (Relocating) — Available Jan 2027" src="./assets/footer-dark.svg" width="100%" />
+  <img alt="Open to AI Engineer roles — Open to relocate, US — Available Jan 2027" src="./assets/footer-dark.svg" width="100%" />
 </picture>
 
 <div align="center">
