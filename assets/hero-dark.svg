@@ -100,7 +100,7 @@
       <text x="1092.0" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#34d399">PASS 94%</text>
       <rect x="728" y="101" width="408" height="6" rx="3" fill="#212936"/>
       <rect x="728" y="101" width="384" height="6" rx="3" fill="#34d399"/>
-      <text x="728" y="120" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#6e7b8b">up from 80% · 3/3 bad policies rejected</text>
+      <text x="728" y="120" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#6e7b8b">dev set, up from 80% · holdout flat 96→95%</text>
     </g>
     <g>
       <text x="728" y="144" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#f0f6fc">serval-agent-eval</text>
@@ -116,7 +116,7 @@
       <text x="1092.0" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#38bdf8">0 LEAKS</text>
       <rect x="728" y="205" width="408" height="6" rx="3" fill="#212936"/>
       <rect x="728" y="205" width="400" height="6" rx="3" fill="#38bdf8"/>
-      <text x="728" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#6e7b8b">1,140 RLS tests · 261ms p95 · 98% cites</text>
+      <text x="728" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#6e7b8b">1,140 RLS tests · 261ms retrieve p95 · 98% cites</text>
     </g>
     <g>
       <text x="728" y="248" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#f0f6fc">prod-backend</text>
