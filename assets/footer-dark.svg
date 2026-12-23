@@ -12,7 +12,7 @@
   <rect x="16" y="22" width="4" height="74" rx="2" fill="#10b981"/>
 
   <circle class="pulse-footer" cx="38" cy="36" r="4.5" fill="#10b981"/>
-  <text x="52" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#34d399">OPEN TO AI ENGINEER ROLES · SAN FRANCISCO, CA (RELOCATING) · AVAILABLE JAN 2027</text>
+  <text x="52" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#34d399">OPEN TO AI ENGINEER ROLES · OPEN TO RELOCATE, US · AVAILABLE JAN 2027</text>
 
   <text x="34" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f0f6fc">Building an AI product that has to hold up in production? Let&apos;s talk.</text>
   <text x="34" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9aa7b8">Multi-tenant RAG, eval-gated agents, and production cloud backends — with numbers behind everything shipped.</text>
