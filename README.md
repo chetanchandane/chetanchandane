@@ -18,18 +18,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/kpi-strip-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/kpi-strip-light.svg" />
-  <img alt="Production AI Engineering Metrics: 0/1,140 cross-tenant leaks, 80% to 94% agent pass rate, 10/10 attacks contained, 261 ms RAG retrieve p95" src="./assets/kpi-strip-dark.svg" width="100%" />
+  <img alt="Production AI Engineering Metrics: 0/1,140 cross-tenant leaks, agent dev-set pass rate 80% to 94% with holdout flat at 96% to 95%, 10/10 attacks contained, 261 ms RAG retrieve p95" src="./assets/kpi-strip-dark.svg" width="100%" />
 </picture>
 
 ---
 
-### Why Founders Hire Me as an AI Engineer
+### What I Build
 
 Most AI demos look great on 5 hand-picked prompts and break the moment real users, tenants, or bad edits hit them. I build **LLM systems from cloud infrastructure to agent logic** — with deterministic CI gates, adversarial evals, and 3+ years of production backend engineering underneath.
 
 ```diff
 - "Prompt looks good on 5 manual runs — ship it."
-+ CI eval gates: Agent-Gate (dev gain + 100% safeguard + hidden holdout) & Serval Eval (blocks 96.67% cite regression)
++ CI eval gates: Agent-Gate (dev gain + zero safeguard regressions + hidden holdout) & Serval Eval (blocks 96.67% cite regression)
 
 - "Filter tenant_id in app code and hope nobody leaks data."
 + PostgreSQL Row-Level Security enforced in the DB + CI leak matrix (0 leaks across 1,140 tenant/role requests)
@@ -38,7 +38,7 @@ Most AI demos look great on 5 hand-picked prompts and break the moment real user
 + Verbatim source-quote verification (98%–100% citation validity) + 30/30 unanswerable refusals + 10/10 attacks contained
 
 - "Fragile notebook wrapper with no observability or load tests."
-+ FastAPI + AWS Lambda/SQS/DLQ + OpenTelemetry + Terraform + k6 load tests (261 ms p95, 0 errors over 3,700 requests)
++ FastAPI + AWS Lambda/SQS/DLQ + OpenTelemetry + Terraform + k6 load tests (retrieval 261 ms p95, 0 errors over 3,700 requests)
 ```
 
 ---
@@ -56,7 +56,7 @@ Most AI demos look great on 5 hand-picked prompts and break the moment real user
 #### 1. [`agent-gate`](https://github.com/chetanchandane/agent-gate) — Regression Gate for AI Agent Changes
 > **[GitHub](https://github.com/chetanchandane/agent-gate)** · **[Live Report](https://chetanchandane.github.io/agent-gate/)** · **[Video Walkthrough](https://youtu.be/VXt3k7bdNls)** · `Solo · 2026`
 
-- **Result:** **94% agent pass rate** (up from 80%, `141/150`) after the gate accepted 1 of 7 candidate policy changes; safeguard pass rate held at **100%** and **3/3 deliberately flawed policies** were rejected.
+- **Result:** **Dev-set pass rate 80% → 94%** (`141/150`) after the gate accepted 1 of 7 candidate policy changes; safeguard cases went from **83% to 100%**, the unseen holdout stayed flat (**96% → 95%**), and **3/3 deliberately flawed policies** were rejected.
 - **How it works:** Built a deterministic CI gate in GitHub Actions — a policy change ships only if it improves a development set, causes **zero regression** on a protected safeguard set, and holds on a hidden holdout set.
 - **Stack:** `Python` `LangGraph` `Anthropic Claude API` `Pydantic` `OpenTelemetry` `GitHub Actions`
 
@@ -70,7 +70,7 @@ Most AI demos look great on 5 hand-picked prompts and break the moment real user
 #### 3. [`rag-data-plane`](https://github.com/chetanchandane/rag-data-plane) — Multi-Tenant RAG Platform on AWS
 > **[GitHub](https://github.com/chetanchandane/rag-data-plane)** · **[Demo Video](https://youtu.be/blWMjSM_nFI)** · `Solo · 2026`
 
-- **Result:** **0 leaks** across a CI leak test of **1,140 requests** (6 tenant/role combinations via PostgreSQL Row-Level Security); **98% citation validity** (`147/150`) with **30/30 unanswerable refusals**; k6 load test at **261 ms p95** with **0 errors over 3,700 requests**.
+- **Result:** **0 leaks** across a CI leak test of **1,140 requests** (6 tenant/role combinations via PostgreSQL Row-Level Security); **98% citation validity** (`147/150`) with **30/30 unanswerable refusals**; k6 load test of retrieval only at **261 ms p95** (warm) with **0 errors over 3,700 requests**; full uncached answers take **4.92 s p95**.
 - **How it works:** Fault-tolerant ingestion (`S3`, `EventBridge`, `SQS`, dead-letter queue) where a worker killed mid-run resumed with **0 duplicate chunks**; hybrid `pgvector` + full-text retrieval and verbatim source-quote verification.
 - **Stack:** `Python` `FastAPI` `AWS Lambda` `SQS` `EventBridge` `PostgreSQL + pgvector (RLS)` `Amazon Bedrock` `Terraform`
 
@@ -83,7 +83,7 @@ Most AI demos look great on 5 hand-picked prompts and break the moment real user
 | --- | --- | --- | --- |
 | **TriageAI** | Multi-agent clinical triage state machine (LangGraph + MCP + ChromaDB RAG + HITL `interrupt()`) | **100% safety recall** (159 msgs), **84% fewer false positives**, 640 load-tested runs (`10.18s` P50) | [GitHub](https://github.com/chetanchandane/TriageAI) |
 | **Clinical Trial Compliance RAG** | FastAPI RAG over FDA/ICH docs (HyDE + hybrid BM25/dense + RRF + Cohere Rerank + Ragas CI gate) | **+37% Context Precision** (`0.59 → 0.80`), **+24% Context Recall** (`0.72 → 0.89`) on 294 questions | [GitHub](https://github.com/chetanchandane/rag) |
-| **Ask Chetan (Digital Twin)** | Context-grounded Claude Haiku portfolio chatbot over curated KB (Vercel serverless + React/TS) | Zero-hallucination strict fallback answering visitor & recruiter questions in real time | [Live](https://chetanchandane.com) |
+| **Ask Chetan (Digital Twin)** | Context-grounded Claude Haiku portfolio chatbot over curated KB (Vercel serverless + React/TS) | Answers only from a curated knowledge base, with a fixed fallback reply when the answer isn't there | [Live](https://chetanchandane.com) |
 
 </details>
 
